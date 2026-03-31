@@ -2,6 +2,8 @@
 
 A visual gallery of all 18 companion species discovered in the **Claude Code** buddy system, reconstructed from leaked source code analysis.
 
+![Preview](preview.png)
+
 **Live Page:** [claude-code-buddy-collection.html](claude-code-buddy-collection.html) — open directly in any browser.
 
 ## Background
