@@ -2,7 +2,7 @@
 
 A visual gallery of all 18 companion species discovered in the **Claude Code** buddy system, reconstructed from leaked source code analysis.
 
-**Live Page:** [buddy-collection.html](buddy-collection.html) — open directly in any browser.
+**Live Page:** [claude-code-buddy-collection.html](claude-code-buddy-collection.html) — open directly in any browser.
 
 ## Background
 
@@ -22,7 +22,7 @@ The feature was gated behind a `BUDDY` feature flag and tied to an April 1–7, 
 
 | File | Description |
 |------|-------------|
-| `buddy-collection.html` | A single-file HTML page that displays all 18 species as interactive cards with ASCII sprites, eye variants, hat options, stats, rarity indicators, and shiny effects |
+| `claude-code-buddy-collection.html` | A single-file HTML page that displays all 18 species as interactive cards with ASCII sprites, eye variants, hat options, stats, rarity indicators, and shiny effects |
 | `README.md` | This file |
 
 ## The 18 Species
