@@ -1,3 +1,5 @@
+
+
 # Claude Code Buddy Collection
 
 A visual gallery of all 18 companion species discovered in the **Claude Code** buddy system, reconstructed from leaked source code analysis.
@@ -73,7 +75,7 @@ Each companion rolls 5 personality stats with a rarity-based floor:
 - One peak stat (high) and one dump stat (low) per companion
 
 ### Shiny
-1% chance. Shiny companions get a golden shimmer overlay and sparkle particle effects.
+1% chance. Shiny companions get a golden shimmer overlay and sparkle particle effects. In this gallery, the Dragon and Ghost cards show the shiny badge.
 
 ## Technical Details
 
